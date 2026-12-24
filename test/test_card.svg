@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="120" rx="14" fill="url(#bg)"/>
+  <text x="240" y="54" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" text-anchor="middle">CrazyTensor × GitHub 图床测试成功</text>
+  <text x="240" y="84" fill="#cbd5e1" font-family="monospace" font-size="13" text-anchor="middle">linbojin/obsidian-images → Obsidian Markdown</text>
+</svg>
